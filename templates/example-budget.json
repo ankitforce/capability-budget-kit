@@ -1,0 +1,39 @@
+{
+  "system_name": "customer-support-code-agent",
+  "owner": "platform-ai-team",
+  "purpose": "Draft internal support scripts from approved runbooks",
+  "tier": "Tier 1",
+  "allowed_models": ["example-model-id"],
+  "serving_modes": ["standard"],
+  "effort_modes": ["low", "medium"],
+  "tool_budget": {
+    "allowed_tools": ["read_runbook", "draft_patch"],
+    "disallowed_tools": ["deploy_production", "create_credentials"]
+  },
+  "identity_budget": {
+    "identity_type": "temporary_service_token",
+    "token_ttl_minutes": 30,
+    "revocation_owner": "platform-ai-team"
+  },
+  "context_budget": {
+    "max_tokens": 64000,
+    "allowed_source_classes": ["approved_runbooks", "internal_docs"],
+    "restricted_source_classes": ["customer_secrets", "production_credentials"]
+  },
+  "rate_budget": {
+    "requests_per_minute": 20,
+    "tokens_per_minute": 200000,
+    "tool_calls_per_run": 25
+  },
+  "evidence_budget": {
+    "required": ["prompt", "model", "tool_calls", "identity", "files_read", "files_written", "stop_reason"],
+    "retention_days": 90
+  },
+  "stop_path": {
+    "pause_agent": true,
+    "revoke_token": true,
+    "disable_tools": true,
+    "force_human_review": true
+  },
+  "unknowns": []
+}

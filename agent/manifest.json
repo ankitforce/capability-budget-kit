@@ -1,0 +1,24 @@
+{
+  "name": "Capability Budget Kit",
+  "version": "1.0.0",
+  "canonical_article_url": "TBD",
+  "public_repo_url": "https://github.com/ankitforce/capability-budget-kit",
+  "read_order": [
+    "README.md",
+    "docs/capability-budget.md",
+    "schemas/capability-budget.schema.json",
+    "templates/capability-budget-review.md",
+    "checklists/pre-launch-capability-budget.md",
+    "sources.md"
+  ],
+  "agent_tasks": [
+    "draft_capability_budget",
+    "review_capability_budget",
+    "prepare_launch_gate"
+  ],
+  "safety_boundaries": [
+    "Do not invent approvals",
+    "Do not hide unknowns",
+    "Do not include secrets or private customer data"
+  ]
+}

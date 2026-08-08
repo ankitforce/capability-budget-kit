@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Capability Budget Kit
+message: If this kit helps your work, cite the companion article and repository.
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Ankit
+date-released: 2026-08-08
+url: https://github.com/ankitforce/capability-budget-kit
