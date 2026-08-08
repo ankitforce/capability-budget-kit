@@ -2,7 +2,7 @@
 
 This repository accompanies the Substack post: `The Capability Budget`.
 
-Canonical article URL: TBD
+Canonical article URL: https://ankitkumar3514.substack.com/p/the-capability-budget
 
 Public repo URL: https://github.com/ankitforce/capability-budget-kit
 
